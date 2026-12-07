@@ -2,6 +2,10 @@
 
 # Laravel Go WordPress
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-wordpress?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-wordpress/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-wordpress/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-wordpress/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-wordpress?style=flat-square)](LICENSE.md)
+
 [WordPress REST API v2](https://developer.wordpress.org/rest-api/) client for [Laravel for Go](https://go.laravel.com): posts, pages, media uploads, categories, tags, comments and users, authenticated with an application password.
 
 Go port of [jeffersongoncalves/laravel-wordpress](https://github.com/jeffersongoncalves/laravel-wordpress).
